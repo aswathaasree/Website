@@ -9,10 +9,36 @@
 <body>
 
   <!-- ===== HEADER (Member 1: feature/header) ===== -->
-  <header class="header">
-    <a href="#" class="logo">Framewell</a>
-    <!-- TODO (Member 1): nav links (Shop, Why us, Contact), search box, Cart button with count -->
-  </header>
+  
+<header class="header">
+
+    <a href="#" class="logo">Framewell.</a>
+
+    <nav class="nav-links">
+        <a href="#">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#why-us">About Us</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search prints..."
+            >
+        </div>
+
+        <button id="cartButton" class="cart-button">
+            Cart (<span id="cartCount">0</span>)
+        </button>
+
+    </div>
+
+</header>
+
 
   <!-- ===== HERO (Shared: develop) ===== -->
   <section class="hero">
