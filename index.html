@@ -11,52 +11,89 @@
   <!-- ===== HEADER (Member 1: feature/header) ===== -->
   
 
+
+<!-- Announcement Bar -->
+<div class="announcement-bar">
+    FREE SHIPPING ON SELECTED PRINTS | EXPLORE OUR COLLECTION
+</div>
+
+<!-- Main Navigation -->
 <header class="header">
 
-    <a href="#" class="logo">
-        FRAMEWELL<span>.</span>
-    </a>
-
-    <nav class="nav-links">
-        <a href="#">Home</a>
-        <a href="#shop">Collections</a>
-        <a href="#why-us">Our Story</a>
-        <a href="#contact">Contact</a>
+    <nav class="nav-left">
+        <a href="#">HOME</a>
+        <a href="#shop">SHOP</a>
+        <a href="#why-us">ABOUT</a>
     </nav>
 
-    <div class="header-actions">
+    <a href="#" class="logo">FRAMEWELL</a>
 
-        <div class="search-box">
-            <input
-                type="text"
-                id="searchInput"
-                placeholder="Find your print..."
-            >
-        </div>
-
+    <nav class="nav-right">
+        <a href="#contact">CONTACT</a>
+        <a href="#shop">COLLECTIONS</a>
         <button id="cartButton" class="cart-button">
-            Cart (<span id="cartCount">0</span>)
+            ♡ <span id="cartCount">0</span>
         </button>
+    </nav>
 
-    </div>
+</header>
 
 </header>
 
 
 
   <!-- ===== HERO (Shared: develop) ===== -->
-  <section class="hero">
-    <h1>Bring the outdoors inside.</h1>
-    <p>Photo prints for your walls.</p>
-    <a href="#shop" class="btn">Shop now</a>
-  </section>
+  
+<section class="hero">
+
+    <div class="hero-content">
+        <p>ART FOR YOUR EVERYDAY</p>
+
+        <h1>Bring the outdoors inside.</h1>
+
+        <p>
+            Discover beautiful photographs
+            that make every space feel like home.
+        </p>
+
+        <a href="#shop" class="btn">Explore Collection</a>
+    </div>
+
+    <div class="hero-image">
+        <img src="images/forest.jpg"
+             alt="Forest landscape">
+    </div>
+
+</section>
+
 
   <!-- ===== PRODUCTS (Member 2: feature/products) ===== -->
-  <section class="shop" id="shop">
-    <h2>Best sellers</h2>
-    <!-- TODO (Member 2): category buttons + product cards (image, name, price, Add to cart) -->
-    <div id="productGrid"></div>
-  </section>
+  
+<section class="collections">
+
+    <h2>Explore Our Collections</h2>
+
+    <div class="collection-grid">
+
+        <div class="collection-card">
+            <img src="images/forest.jpg" alt="Forest photography">
+            <h3>Nature</h3>
+        </div>
+
+        <div class="collection-card">
+            <img src="images/city.jpg" alt="City photography">
+            <h3>City</h3>
+        </div>
+
+        <div class="collection-card">
+            <img src="images/colourful.jpg" alt="Colourful abstract photography">
+            <h3>Abstract</h3>
+        </div>
+
+    </div>
+
+</section>
+
 
   <!-- ===== CART (Member 3: feature/cart) ===== -->
   <!-- TODO (Member 3): cart drawer with items, + / − buttons, subtotal and Checkout -->
